@@ -1,5 +1,10 @@
 [
   {
+    "name": "OneMJJ",
+    "url": "https://onemjj.com/",
+    "icon": "fa fa-home"
+  },
+  {
     "name": "博客",
     "url": "https://blog.onemjj.com",
     "icon": "fa fa-blog"
@@ -10,7 +15,7 @@
     "icon": "fa fa-image"
   },
   {
-    "name": "22のkk探针",
+    "name": "CF探针",
     "url": "https://tz.onemjj.com",
     "icon": "fa-solid fa-xmarks-lines"
   }
